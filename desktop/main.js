@@ -2,7 +2,7 @@ const { app, BrowserWindow, shell } = require('electron');
 
 app.disableHardwareAcceleration();
 
-const APP_URL = 'https://cardmakerpro.jv7.workers.dev/'; 
+const APP_URL = 'https://cardmakerpro.jv7.workers.dev'; 
 
 function createWindow() {
   const win = new BrowserWindow({
