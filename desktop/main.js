@@ -1,6 +1,5 @@
 const { app, BrowserWindow, shell } = require('electron');
 
-// Prevent blank white screen on some Windows GPU drivers
 app.disableHardwareAcceleration();
 
 const APP_URL = 'https://cardmakerpro.jv7.workers.dev/'; 
