@@ -1,0 +1,23 @@
+{
+  "name": "pvc-glossy-desktop",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "build": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.jarvisv2.pvcglossy",
+    "productName": "PVC Glossy",
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  }
+}
