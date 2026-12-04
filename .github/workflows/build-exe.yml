@@ -1,0 +1,30 @@
+name: Build PVC Glossy EXE
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Electron dependencies
+        working-directory: ./desktop
+        run: npm install
+
+      - name: Build Windows x64 EXE
+        working-directory: ./desktop
+        run: npm run build
+
+      - name: Upload EXE Artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: PVC-Glossy-Windows-EXE
+          path: desktop/dist/*.exe
